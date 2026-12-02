@@ -35,6 +35,21 @@
     <p>研究の作業を手早くするためのツールを、GitHub で公開しています。ブラウザで使うツールは、インストールが不要で、<strong>読み込んだファイルが外部に送信されることはありません</strong>(処理はすべてブラウザ内で行われます)。画面は日本語と英語を切り替えられます。すべてのリポジトリは <a href="https://github.com/ken1yama?tab=repositories" target="_blank" rel="noopener">GitHub のプロフィール</a>から見られます。</p>
     <div class="apps">
       <article class="app">
+        <h2>Kumitate(組立)</h2>
+        <p>量子化学計算のインプットを作るための、分子モデリングツールです。GaussView に近い操作で使えます。</p>
+        <ul class="feat">
+          <li>元素やフラグメント(環、ポルフィン、よく使う置換基や配位子)を置いて組み立て、結合長・角度・二面角を設定できます。構造式を描くか SMILES を入力すると、3D 構造を作ります</li>
+          <li>点群の判定と対称化、Gaussian の標準方位への配置、座標の回転・反転・原点の移動</li>
+          <li>NICS 計算用のゴースト原子(Bq)の配置。NICS(0)、NICS(±1)、NICS-Z、NICS-XY のスキャン、2次元グリッドに対応します</li>
+          <li><code>.gjf</code>、<code>.com</code>、<code>.xyz</code>、<code>.mol</code>、<code>.sdf</code>、<code>.cif</code>、Gaussian の <code>.log</code> / <code>.out</code> を開き、<code>.gjf</code>、<code>.xyz</code>、<code>.mol</code>、PNG で保存できます</li>
+        </ul>
+        <p class="tags"><span>Gaussian</span><span>分子モデリング</span><span>NICS</span><span>MIT License</span></p>
+        <p class="links">
+          <a class="doi" href="https://ken1yama.github.io/kumitate/" target="_blank" rel="noopener">アプリを開く</a>
+          <a class="doi alt" href="https://github.com/ken1yama/kumitate" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </article>
+      <article class="app">
         <h2>Gaussian16 → XYZ Converter &amp; Viewer</h2>
         <p>Gaussian 16 のインプット・アウトプットファイルから座標を取り出して XYZ 形式に変換し、3D で表示・編集します。</p>
         <ul class="feat">
@@ -127,7 +142,7 @@
 
   </main>
   <footer class="wrap">
-    <small>&copy; 2026 Ken-ichi Yamashita. Last updated: 2026-11-27.</small>
+    <small>&copy; 2026 Ken-ichi Yamashita. Last updated: 2026-12-02.</small>
   </footer>
   <script>
   // phone: the menu is one scrolling row; bring the current page's link into view
