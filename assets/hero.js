@@ -154,7 +154,8 @@
     else {
       var sync = function () {
         pb.setAttribute('aria-pressed', String(paused));
-        pb.setAttribute('aria-label', paused ? '分子を動かす' : '分子の動きを止める');
+        var en = document.documentElement.lang === 'en';
+        pb.setAttribute('aria-label', paused ? (en ? 'Play the animation' : '分子を動かす') : (en ? 'Pause the animation' : '分子の動きを止める'));
       };
       sync();
       pb.addEventListener('click', function () {

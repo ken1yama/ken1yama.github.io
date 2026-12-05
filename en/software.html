@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Software | Ken-ichi Yamashita</title>
+  <meta name="description" content="Browser tools and scripts for computational and structural chemistry.">
+  <link rel="canonical" href="https://ken1yama.github.io/en/software.html">
+  <link rel="alternate" hreflang="ja" href="https://ken1yama.github.io/software.html">
+  <link rel="alternate" hreflang="en" href="https://ken1yama.github.io/en/software.html">
+  <link rel="alternate" hreflang="x-default" href="https://ken1yama.github.io/software.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ken-ichi Yamashita">
+  <meta property="og:title" content="Software | Ken-ichi Yamashita">
+  <meta property="og:description" content="Browser tools and scripts for computational and structural chemistry.">
+  <meta property="og:url" content="https://ken1yama.github.io/en/software.html">
+  <meta property="og:image" content="https://ken1yama.github.io/assets/og.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.ico" sizes="32x32 16x16" type="image/x-icon">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#15103a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yusei+Magic&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Ken-ichi Yamashita</a>
+      <nav><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="gallery.html">Gallery</a><a href="activities.html">Activities</a><a href="cv.html">CV</a><a href="software.html" aria-current="page">Software</a><a href="links.html">Links</a><a class="lang" href="../software.html" hreflang="ja" lang="ja">日本語</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+
+    <h1 class="page-title">Software</h1>
+    <p>Tools I wrote to speed up everyday research work, published on GitHub. The browser tools need no installation, and <strong>the files you open are never uploaded</strong>; everything runs in your browser. All repositories are on <a href="https://github.com/ken1yama?tab=repositories" target="_blank" rel="noopener">my GitHub profile</a>.</p>
+    <div class="apps">
+      <article class="app">
+        <h2>Kumitate</h2>
+        <p>A molecular model builder for quantum-chemistry input files, used much like GaussView: build from elements and fragments, draw a structure or type SMILES to get 3D coordinates, find and symmetrize point groups, place ghost atoms for NICS, and save Gaussian input files.</p>
+        <p class="tags"><span>Gaussian</span><span>Molecular modeling</span><span>NICS</span><span>MIT License</span></p>
+        <p class="links">
+          <a class="doi" href="https://ken1yama.github.io/kumitate/" target="_blank" rel="noopener">Open the app</a>
+          <a class="doi alt" href="https://github.com/ken1yama/kumitate" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </article>
+      <article class="app">
+        <h2>Gaussian16 → XYZ Converter &amp; Viewer</h2>
+        <p>Extracts coordinates from Gaussian 16 input and output files, converts them to XYZ, and shows and edits the structure in 3D. Can also save GJF files. An offline single-file version is available.</p>
+        <p class="tags"><span>Gaussian 16</span><span>XYZ</span><span>3D view</span><span>MIT License</span></p>
+        <p class="links">
+          <a class="doi" href="https://ken1yama.github.io/gaussian-xyz-converter/" target="_blank" rel="noopener">Open the app</a>
+          <a class="doi alt" href="https://github.com/ken1yama/gaussian-xyz-converter" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </article>
+      <article class="app">
+        <h2>OT-LCDFT-RCCS</h2>
+        <p>A Python script that optimally tunes the range-separation parameter ω (and α, β) of long-range corrected functionals by minimizing J², submitting Gaussian 16 jobs on the RCCS supercomputer (Institute for Molecular Science).</p>
+        <p class="tags"><span>Gaussian 16</span><span>LC-DFT</span><span>Optimal tuning</span><span>Python</span><span>MIT License</span></p>
+        <p class="links">
+          <a class="doi" href="https://github.com/ken1yama/OT-LCDFT-RCCS" target="_blank" rel="noopener">GitHub</a>
+        </p>
+        <p class="muted">Runs on RCCS, not in the browser. Gaussian 16 and an RCCS account are required.</p>
+      </article>
+      <article class="app">
+        <h2>CIF Completer</h2>
+        <p>Fills the <code>?</code> placeholders of a SHELXL-refined CIF with values from the diffractometer software's output, and builds Word tables for a paper's SI.</p>
+        <p class="tags"><span>Crystallography</span><span>CIF</span><span>SHELXL</span><span>Word</span><span>MIT License</span></p>
+        <p class="links">
+          <a class="doi" href="https://ken1yama.github.io/cif-completer/" target="_blank" rel="noopener">Open the app</a>
+          <a class="doi alt" href="https://github.com/ken1yama/cif-completer" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </article>
+      <article class="app">
+        <h2>Image Resizer (cm / dpi)</h2>
+        <p>Crops images and resizes them to a print size in cm at a given resolution in dpi, writing the dpi into PNG and JPEG files.</p>
+        <p class="tags"><span>Image processing</span><span>Figures</span><span>dpi</span><span>MIT License</span></p>
+        <p class="links">
+          <a class="doi" href="https://ken1yama.github.io/image-resizer-cm-dpi/" target="_blank" rel="noopener">Open the app</a>
+          <a class="doi alt" href="https://github.com/ken1yama/image-resizer-cm-dpi" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </article>
+      <article class="app">
+        <h2>Gaussian / ORCA Output Parser</h2>
+        <p>Collects job type, energies, imaginary frequencies, point group and settings from Gaussian and ORCA output files into one table, with energy differences, and saves CSV.</p>
+        <p class="tags"><span>Gaussian</span><span>ORCA</span><span>CSV</span><span>MIT License</span></p>
+        <p class="links">
+          <a class="doi" href="https://ken1yama.github.io/gaussian-orca-parser/" target="_blank" rel="noopener">Open the app</a>
+          <a class="doi alt" href="https://github.com/ken1yama/gaussian-orca-parser" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </article>
+      <article class="app">
+        <h2>TDDFT Spectrum Viewer</h2>
+        <p>Reads Gaussian TDDFT output and shows the transition table and the UV-Vis spectrum, in the spirit of GaussSum. Saves CSV, PNG and SVG.</p>
+        <p class="tags"><span>Gaussian</span><span>TD-DFT</span><span>UV-Vis</span><span>MIT License</span></p>
+        <p class="links">
+          <a class="doi" href="https://ken1yama.github.io/tddft-spectrum-viewer/" target="_blank" rel="noopener">Open the app</a>
+          <a class="doi alt" href="https://github.com/ken1yama/tddft-spectrum-viewer" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </article>
+    </div>
+
+  </main>
+  <footer class="wrap">
+    <small>&copy; 2026 Ken-ichi Yamashita. Last updated: 2026-12-05.</small>
+  </footer>
+  <script>
+  // phone: the menu is one scrolling row; bring the current page's link into view
+  (function () {
+    var c = document.querySelector('.site-header nav [aria-current]'), n = c && c.parentNode;
+    if (n && n.scrollWidth > n.clientWidth) n.scrollLeft = c.offsetLeft - (n.clientWidth - c.offsetWidth) / 2;
+  })();
+  </script>
+</body>
+</html>
