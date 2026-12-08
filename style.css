@@ -155,7 +155,8 @@ a.doi.alt { color: var(--accent); background: transparent; border: 1px solid var
 a.doi.press { color: var(--fg); background: transparent; border: 1px dashed var(--muted); }
 
 /* software / links */
-.apps { display: grid; gap: 16px; margin-top: 16px; }
+.apps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 16px; }
+.app { overflow-wrap: anywhere; }
 .app { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 4px 20px 12px; }
 .app h2 { border: 0; display: block; margin: 12px 0 4px; font-size: 1.15rem; }
 .app.placeholder { border-style: dashed; }
